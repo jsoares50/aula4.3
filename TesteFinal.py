@@ -1,0 +1,4 @@
+Testefinal = "Sucesso"
+
+print(F"isso foi um {TesteFinal} de teste")
+
